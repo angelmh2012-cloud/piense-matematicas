@@ -79,7 +79,7 @@
       }).then(ok => { if (ok) { a.synced = true; save(); } });
       return a;
     },
-    /* Prueba en curso (para no perderla al recargar) */
+    /* Prueba en curso (para no perderla al recargar) 
     setActive(state) { DB.active = state; save(); },
     getActive() { return DB.active; },
     clearActive() { DB.active = null; save(); },
