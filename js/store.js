@@ -1,5 +1,5 @@
 /* Almacenamiento: perfiles e intentos en el navegador (localStorage)
-   con sincronización opcional a Supabase. */
+   con sincronización opcional a Supabase. 
 (function (G) {
   'use strict';
   const KEY = 'pienseMate.v1';
@@ -104,4 +104,4 @@
     }
   };
   G.Store = Store;
-})(window);
+})(window);*/
