@@ -11,12 +11,12 @@
       const raw = G.localStorage.getItem(KEY);
       const d = raw ? JSON.parse(raw) : null;
       if (d && d.users) return d;
-    } catch (e) { /* almacenamiento no disponible */ }
+    } catch (e) { /* almacenamiento no disponible  }
     return { users: {}, current: null, attempts: [], active: null };
   }
   let DB = load();
   function save() {
-    try { G.localStorage.setItem(KEY, JSON.stringify(DB)); } catch (e) { /* sin persistencia */ }
+    try { G.localStorage.setItem(KEY, JSON.stringify(DB)); } catch (e) { /* sin persistencia  }
   }
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
